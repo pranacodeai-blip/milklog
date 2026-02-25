@@ -1,26 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg:            #0f1117;
+  --surface:       #1a1d27;
+  --surface2:      #22263a;
+  --border:        #2e3350;
+  --accent-milk:   #f5c97a;
+  --accent-breast: #f4a0b0;
+  --accent-pump:   #a0c4f4;
+  --accent-pee:    #ffe066;
+  --accent-poop:   #c8a97a;
+  --accent-sleep:  #9b8fe0;
+  --text:          #e8eaf6;
+  --text-muted:    #6b7194;
+  --radius:        18px;
+  --radius-sm:     10px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.25s ease;
 }
